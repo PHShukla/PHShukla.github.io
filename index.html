@@ -25,13 +25,31 @@
     @media(max-width:370px){.shell{width:calc(100% - 28px)}.focus-grid{grid-template-columns:1fr}.focus-card{min-height:105px}.hero h1{font-size:61px}.hero-art{min-height:300px}.float-card{width:185px}.float-card strong{font-size:19px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
     @media print{body{background:white;color:#111}.site-header,.hero-art,.hero-actions,.filters,.experience-hint,#progress,.focus-grid,.contact-links,.toast{display:none!important}.hero{padding:30px 0}.hero-grid,.two-col{display:block}section.content-section{padding:25px 0}.reveal{opacity:1;transform:none}.contact{padding:25px 0;color:#111;background:white}.contact h2{font-size:36px}.contact-content p,.contact-foot{color:#222}.job details:not([open]) .job-body{display:block!important}.job summary{padding:12px}.job-body{padding:10px 12px}.job{break-inside:avoid}.edu-card{break-inside:avoid}.site-footer{display:none}}
-  </style>
+  
+    /* Writing: editorial, minimalist list with generous spacing and fine rules. */
+    .writing-section{background:var(--surface)}
+    .writing-period{color:var(--accent)}
+    .writing-section .section-heading{margin-bottom:42px}
+    .writing-list{border-top:1px solid var(--line)}
+    .writing-entry{display:grid;grid-template-columns:125px minmax(0,1fr);gap:30px;border-bottom:1px solid var(--line);padding:32px 0 37px;align-items:start;transition:padding-left .2s ease}
+    .writing-meta{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--faint);padding-top:12px}
+    .writing-meta span{padding:0 5px;color:var(--accent)}
+    .writing-detail h3{max-width:760px;margin:0 0 15px;font-family:var(--serif);font-size:clamp(23px,2.8vw,34px);line-height:1.23;letter-spacing:-.035em;font-weight:400}
+    .writing-detail h3 a{text-decoration:none;transition:color .2s ease}
+    .writing-detail h3 a:hover,.writing-detail h3 a:focus-visible{color:var(--accent)}
+    .writing-read{display:inline-flex;align-items:center;gap:8px;color:var(--accent);text-decoration:none;font-size:13px;font-weight:700;border-bottom:1px solid transparent;transition:border-color .2s ease}
+    .writing-read:hover,.writing-read:focus-visible{border-bottom-color:currentColor}
+    .writing-read span{transition:transform .2s ease}
+    .writing-read:hover span{transform:translate(2px,-2px)}
+    @media(max-width:760px){.writing-section .section-heading{margin-bottom:24px}.writing-entry{grid-template-columns:1fr;gap:4px;padding:23px 0 28px}.writing-meta{padding-top:0}.writing-detail h3{font-size:26px}}
+
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a><div id="progress" aria-hidden="true"></div>
   <header class="site-header"><div class="shell nav">
     <a class="brand" href="#home" aria-label="Pranay Shukla, home"><span class="brand-mark">PS</span><span class="brand-name">Pranay Shukla<span style="color:var(--accent)">.</span></span></a>
-    <nav class="nav-links" id="nav-links" aria-label="Primary navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+    <nav class="nav-links" id="nav-links" aria-label="Primary navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav>
     <div class="nav-actions"><button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle light / dark theme"><svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 15.6A9 9 0 0 1 8.4 3.5 9 9 0 1 0 20.5 15.6Z"/></svg></button><button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </div></header>
   <main id="main">
@@ -51,7 +69,28 @@
       <article class="job" data-group="earlier"><details><summary><span><span class="job-company">Logistics Plus Inc.</span><span class="job-title">Logistics Specialist</span><span class="job-date">January 2007 – November 2007</span></span><span class="job-toggle" aria-hidden="true">+</span></summary><div class="job-body"><p>Logistics Specialist.</p></div></details></article>
     </div><p class="time-note">Some S&amp;P Global responsibilities overlap in time, as recorded in the résumé.</p></div></section>
     <section class="content-section education-section" id="education" aria-labelledby="education-title"><div class="shell"><div class="section-heading reveal"><div><span class="overline">04 / Education</span><h2 id="education-title">Foundations.</h2></div><p>Business, quantitative sciences and shipping-specific professional education.</p></div><div class="education-grid reveal"><article class="edu-card"><span class="edu-index">01 / PROFESSIONAL</span><h3>Institute of Chartered Shipbrokers</h3><p>PQE — Dry Cargo Chartering and Ship Sale &amp; Purchase</p></article><article class="edu-card"><span class="edu-index">02 / POSTGRADUATE</span><h3>IILM University, Gurugram</h3><p>Master of Business Administration · Finance</p></article><article class="edu-card"><span class="edu-index">03 / UNDERGRADUATE</span><h3>Chatrapati Sahuji Maharaj Kanpur University, Kanpur</h3><p>Bachelor’s Degree · Mathematics and Chemistry</p></article></div></div></section>
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="shell"><span class="overline">05 / Contact</span><h2 id="contact-title">Let's connect<br><em>the next idea.</em></h2><div class="contact-content"><p>I'm interested in conversations about building products, scaling teams, market structure, commodities and opportunities across existing and new businesses.</p><div class="contact-links"><a class="btn btn-primary" href="mailto:pranay.shukla@spglobal.com">Email me ↗</a><a class="btn btn-outline" href="https://www.linkedin.com/in/pranay-shukla-00a60b171" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><button class="btn btn-outline" id="copy-email" type="button">Copy email ⧉</button></div></div><div class="contact-foot"><span>Singapore</span><span aria-hidden="true">·</span><a href="tel:+6598334603">+65 9833 4603</a><span aria-hidden="true">·</span><a href="mailto:pranay.shukla@spglobal.com">pranay.shukla@spglobal.com</a><span aria-hidden="true">·</span><a id="download-resume" download="Pranay_Shukla_Profile.pdf" href="#">Download original résumé ↧</a></div></div></section>
+    
+<section id="writing" class="content-section writing-section" aria-labelledby="writing-title">
+  <div class="shell">
+    <div class="section-heading reveal">
+      <div>
+        <span class="overline">05 / Writing</span>
+        <h2 id="writing-title">Writing<span class="writing-period">.</span></h2>
+      </div>
+      <p>Notes on product management. Newest first.</p>
+    </div>
+    <div class="writing-list reveal" role="list" aria-label="Writing, newest first">
+      <article class="writing-entry" role="listitem">
+        <div class="writing-meta">01 <span aria-hidden="true">/</span> Essay</div>
+        <div class="writing-detail">
+          <h3><a href="https://lnkd.in/p/gAdaQeJp" target="_blank" rel="noopener noreferrer">Shipping update</a></h3>
+          <a class="writing-read" href="https://lnkd.in/p/gAdaQeJp" target="_blank" rel="noopener noreferrer" aria-label="Read Shipping update on LinkedIn (opens in a new tab)">Read on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title"><div class="shell"><span class="overline">06 / Contact</span><h2 id="contact-title">Let's connect<br><em>the next idea.</em></h2><div class="contact-content"><p>I'm interested in conversations about building products, scaling teams, market structure, commodities and opportunities across existing and new businesses.</p><div class="contact-links"><a class="btn btn-primary" href="mailto:pranay.shukla@spglobal.com">Email me ↗</a><a class="btn btn-outline" href="https://www.linkedin.com/in/pranay-shukla-00a60b171" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><button class="btn btn-outline" id="copy-email" type="button">Copy email ⧉</button></div></div><div class="contact-foot"><span>Singapore</span><span aria-hidden="true">·</span><a href="tel:+6598334603">+65 9833 4603</a><span aria-hidden="true">·</span><a href="mailto:pranay.shukla@spglobal.com">pranay.shukla@spglobal.com</a><span aria-hidden="true">·</span><a id="download-resume" download="Pranay_Shukla_Profile.pdf" href="#">Download original résumé ↧</a></div></div></section>
   </main><footer class="site-footer"><div class="shell footer-row"><span>© <span id="year">2026</span> Pranay Shukla. Personal profile.</span><span>Research. Products. Market intelligence. &nbsp; <a href="#home">Back to top ↑</a></span></div></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script>
   (()=>{
